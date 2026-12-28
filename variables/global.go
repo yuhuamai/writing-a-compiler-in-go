@@ -31,7 +31,7 @@ const (
 	T_IDENT
 )
 
-//Ast ops
+// Ast ops
 const (
 	A_ADD = iota
 	A_SUBTRACT

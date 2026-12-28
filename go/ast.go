@@ -2,7 +2,7 @@ package main
 
 import "fmt"
 
-//Ast ops
+// Ast ops
 const (
 	A_ADD = iota
 	A_SUBTRACT
