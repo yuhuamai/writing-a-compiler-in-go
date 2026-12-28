@@ -53,7 +53,7 @@ const (
 	T_SEMI
 )
 
-//Ast ops
+// Ast ops
 const (
 	A_EOF_PLACEHOLDER = iota //used to T_TOKEN == A_OP in getAstType
 	A_ADD
